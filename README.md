@@ -2,16 +2,21 @@
 
 在 QQ 里直接和 Claude Code 对话。通过 QQ 官方机器人 API 收发消息，支持图片识别、文件处理和富媒体回复。
 
+本项目参考：[OpenClaw QQBot]([https://claude.ai/code](https://github.com/tencent-connect/openclaw-qqbot))，初始版本功能有限，欢迎提交PR。
+
+<img width="1592" height="732" alt="image" src="https://github.com/user-attachments/assets/a2a17800-a662-4c5f-a7ee-b5aa6e417d7d" />
+
+
 
 ## 前置条件
 
 - [Bun](https://bun.sh) >= 1.0
 - [Claude Code](https://claude.ai/code) CLI >=2.1.87
-- 在 [QQ 开放平台](https://q.qq.com) 申请的机器人账号（获取 AppID 和 AppSecret，可以使用*龙虾专用入口*申请的机器人）
+- 在 [QQ 开放平台](https://q.qq.com) 申请的机器人账号（获取 AppID 和 AppSecret，推荐使用**龙虾专用入口**申请的机器人）
 
 ## 安装
 
-将仓库克隆到本机**以~/qqbot-channel为例**：
+将仓库克隆到本机，**以~/qqbot-channel为例**：
 
 ```bash
 git clone https://github.com/ZhongtaoWang/qqbot-claude-channel.git ~/qqbot-channel
@@ -43,7 +48,7 @@ claude mcp add qqbot \
 claude --dangerously-load-development-channels server:qqbot
 ```
 
-连接 QQ 网关后，在 QQ 里向机器人发消息即可开始对话。
+在 QQ 里向机器人发消息即可开始对话。
 
 ## 使用场景
 
@@ -58,21 +63,6 @@ claude --dangerously-load-development-channels server:qqbot
   - 回复 `no {id}` 拒绝
   - 回复 `always {id}` 始终允许该工具（本次会话内有效）
 
-## 建议配置
-
-QQ 回复工具默认每次调用都需要在终端确认。建议将其加入自动允许列表，避免频繁确认：
-
-在项目的 `.claude/settings.local.json` 中添加：
-
-```json
-{
-  "permissions": {
-    "allow": ["mcp__qqbot__reply"]
-  }
-}
-```
-
-或者在全局设置 `~/.claude/settings.json` 中添加，对所有项目生效。
 
 ## 环境变量
 
