@@ -2,7 +2,7 @@
 
 在 QQ 里直接和 Claude Code 对话。通过 QQ 官方机器人 API 收发消息，支持图片识别、文件处理和富媒体回复。
 
-本项目参考：[OpenClaw QQBot]([https://claude.ai/code](https://github.com/tencent-connect/openclaw-qqbot))，初始版本功能有限，欢迎提交PR。
+本项目参考：[OpenClaw QQBot](https://github.com/tencent-connect/openclaw-qqbot)，初始版本功能有限，欢迎提交PR。
 
 <img width="1592" height="732" alt="image" src="https://github.com/user-attachments/assets/a2a17800-a662-4c5f-a7ee-b5aa6e417d7d" />
 
